@@ -9,6 +9,20 @@ Every result below is for **recipes the model never saw in training**.
 
 ![Results](results/summary.png)
 
+## Demo
+
+Explore every recording, compare the model with the truth, or break a recipe yourself:
+
+```bash
+pip install -r app/requirements.txt
+streamlit run app/streamlit_app.py
+```
+
+Or with Docker: `docker build -t mistake-demo . && docker run -p 8501:8501 mistake-demo`, then open
+<http://localhost:8501>.
+
+![Demo: the model finds that a step is missing, and the page shows which steps it matched wrongly](results/demo.png)
+
 ## Main findings
 
 1. **Step matching went from chance level to 53.5%.** The first version matched 5.8% of steps correctly
@@ -108,6 +122,8 @@ src/mistake_detection/
   detector.py     explainable mistake detector
   adapter.py      contrastive adapter
   gnn.py          GNN used for comparison
+  demo.py         logic behind the demo page
+app/              Streamlit demo
 scripts/          one script per result table
 tests/            unit tests, including one for the original label leak
 ```
