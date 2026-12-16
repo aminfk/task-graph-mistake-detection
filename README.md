@@ -1,5 +1,7 @@
 # Mistake detection in cooking videos with task graphs
 
+[![Open the live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://task-graph-mistake-detection.streamlit.app/)
+
 Given a first-person video of someone following a recipe, did they make a mistake, and which one?
 This project matches each part of the video to a recipe step, then checks the result against the
 recipe's **task graph** (which steps must come before which) to find skipped and out-of-order steps.
@@ -11,15 +13,13 @@ Every result below is for **recipes the model never saw in training**.
 
 ## Demo
 
-Explore every recording, compare the model with the truth, or break a recipe yourself:
+**[Open the live demo](https://task-graph-mistake-detection.streamlit.app/)** to explore every recording, compare the model with the truth, or break a
+recipe yourself. To run it on your own computer:
 
 ```bash
 pip install -r app/requirements.txt
 streamlit run app/streamlit_app.py
 ```
-
-Or with Docker: `docker build -t mistake-demo . && docker run -p 8501:8501 mistake-demo`, then open
-<http://localhost:8501>.
 
 ![Demo: the model finds that a step is missing, and the page shows which steps it matched wrongly](results/demo.png)
 
