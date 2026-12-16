@@ -1,0 +1,4 @@
+swap score,auc,95ci
+with video,73.0,
+without video,71.8,
+gain from video,1.2,-3.9 to 5.4

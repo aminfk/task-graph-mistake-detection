@@ -1,0 +1,8 @@
+method,accuracy,accuracy_95ci,recordings_in_valid_order,recordings_with_order_mistakes
+Random guess,6.7,,,
+Task graph only (no video),37.7,32.8-43.2,45.0,21.2
+Typical step position (no video),42.7,37.9-47.8,49.5,27.5
+Task graph + duration (no video),43.4,37.6-49.9,52.0,24.2
+"Video, Hungarian matching",25.0,21.7-28.4,25.4,24.1
+Video + task-graph order,51.9,47.7-56.4,60.5,32.4
+Video + task-graph order + duration,53.5,49.1-58.2,62.9,32.2

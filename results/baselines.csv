@@ -1,0 +1,5 @@
+method,accuracy,balanced_accuracy,f1,auc,auc_skipped,auc_order,auc_execution,accuracy_95ci,auc_95ci
+Always predict the majority class,57.2,50.0,72.8,50.0,50.0,50.0,50.0,52.7-61.8,50.0-50.0
+Mean video embedding + logistic regression,60.1,57.4,68.5,62.5,64.3,64.2,51.9,54.2-65.7,55.4-69.5
+Segment count vs recipe length (no video),78.3,81.0,76.8,79.0,96.5,45.4,50.5,74.1-82.5,74.3-83.6
+Task-graph rules with TRUE steps (ceiling),85.4,84.8,87.4,91.6,98.0,98.3,53.6,80.5-89.6,88.6-94.5
